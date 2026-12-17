@@ -1,0 +1,12 @@
+{
+  "_why": "House rule: English words are written in English. The Mongolian ASR spells them in Cyrillic; this maps the ASR/script spelling (normalised, lower case) to what goes on screen.",
+  "english": {
+    "коммент": "comment",
+    "хайп": "hype",
+    "пик": "peak",
+    "скилл": "skill",
+    "карьер": "career",
+    "бизнес": "business"
+  },
+  "borderline_left_in_cyrillic": ["процесс", "пост"]
+}

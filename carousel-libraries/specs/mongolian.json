@@ -1,0 +1,12 @@
+{
+  "title": "hype-vs-skill-mn",
+  "brand": "MOON",
+  "note": "Mongolian stress test. Written by Claude, not checked by a native speaker. English words stay English.",
+  "slides": [
+    {"kind": "cover", "kicker": "hype vs skill", "title": "Hype\nөнгөрнө.\nSkill\nүлдэнэ.", "sub": "Таван слайд, нэг санаа"},
+    {"kind": "statement", "kicker": "асуудал", "title": "Бүгд дараагийн *tool*-ыг хөөж байна.", "note": "Эхлээд нэг санаагаа сонго."},
+    {"kind": "steps", "kicker": "дараалал", "title": "Нэг яриа, нэг *reel*", "steps": ["Чөлөөтэй нэг удаа ярь", "Зөвхөн НЭГ санаа сонго", "AI-аар зүсүүлж, caption хийлгэ"], "note": "Нэг ярианаас нэг reel"},
+    {"kind": "compare", "kicker": "өмнө / дараа", "left": {"label": "Өмнө", "text": "Timeline дээр гараар засах"}, "right": {"label": "Дараа", "text": "Нэг санаа. Нэг reel. B-roll байхгүй."}},
+    {"kind": "cta", "kicker": "чиний ээлж", "title": "Comment", "pill": "AI", "sub": "Бэлэн болтлоо хүлээлгүй эхэл."}
+  ]
+}

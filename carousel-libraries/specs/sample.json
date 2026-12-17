@@ -1,0 +1,12 @@
+{
+  "title": "hype-vs-skill",
+  "brand": "MOON",
+  "note": "Sample copy for comparing looks. The Mongolian lines were written by Claude and not checked by a native speaker.",
+  "slides": [
+    {"kind": "cover", "kicker": "hype vs skill", "title": "Hype\nfades.\nSkill\nstays.", "sub": "One idea, in five swipes"},
+    {"kind": "statement", "kicker": "the problem", "title": "Everyone is chasing the next *tool*.", "note_label": "in mongolian", "tag": "alert: hype detected", "note": "Hype өнгөрнө, skill үлдэнэ."},
+    {"kind": "steps", "kicker": "the loop", "title": "One ramble, one *reel*", "steps": ["Record one raw ramble", "Pick ONE idea", "Let AI cut and caption it"], "note": "Нэг ярианаас нэг reel"},
+    {"kind": "compare", "kicker": "before / after", "left": {"label": "Before", "text": "Scrubbing a timeline"}, "right": {"label": "After", "text": "One idea. One reel. No B-roll."}},
+    {"kind": "cta", "kicker": "your move", "title": "Comment", "pill": "AI", "sub": "Бэлэн болтлоо хүлээлгүй эхэл."}
+  ]
+}

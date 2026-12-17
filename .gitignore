@@ -1,0 +1,34 @@
+# toolchain installed by the SessionStart hook
+vendor/
+node_modules/
+__pycache__/
+*.pyc
+
+# generated gallery page (rebuild with motion-graphic-libraries/gallery/build_gallery.py)
+motion-graphic-libraries/gallery/site/
+
+# media and per-project scratch: never committed (finished videos in exports/ too)
+projects/*/raw/
+projects/*/work/
+projects/*/renders/
+projects/*/.hyperframes/
+projects/*/storyboard/frame-*.html
+projects/*/storyboard/board/
+projects/*/assets/*
+!projects/*/assets/*.json
+*.mov
+*.MOV
+*.mp4
+*.m4a
+*.wav
+*.mp3
+*.png
+*.jpg
+.env
+
+# Google Fonts fetched on demand by mgl/fonts.py (OFL, not committed)
+motion-graphic-libraries/assets/fonts/g-*
+
+# carousel library: renders and the generated gallery page (rebuild with carousel-libraries/build.py + gallery/build_gallery.py)
+carousel-libraries/out/
+carousel-libraries/gallery/site/
