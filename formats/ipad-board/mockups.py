@@ -1,14 +1,17 @@
 """Layout mockups for a board-mode reel on ONE real frame of the Zoom recording, to show the creator before building.
 Writes A_centred.png, B_follow.png, C_split.png (face top), C2_wide.png / C2_zoom.png (C flipped: board top, face bottom) and previews.
-Captions are placeholders in Inter (layout only, not the onest set). Crops are for a 1920x1334 Zoom recording; change them for another setup.
+Captions are placeholders in Inter, or Arial Bold on macOS / Windows (layout only, not the onest set). Crops are for a 1920x1334 Zoom recording; change them for another setup.
 usage: python3 formats/ipad-board/mockups.py <frame.png> <out-dir>     (frame: ffmpeg -ss 470 -i src.mp4 -frames:v 1 frame.png)
 """
+import os
 import sys
 from PIL import Image, ImageDraw, ImageFont
 
 src = Image.open(sys.argv[1]).convert("RGB"); out = sys.argv[2]
 W, H = 1080, 1920
-B = "/usr/share/fonts/opentype/inter/Inter-Bold.otf"
+# A bold font with Cyrillic: Inter on Linux, Arial Bold on macOS / Windows.
+FONTS = ["/usr/share/fonts/opentype/inter/Inter-Bold.otf", "/System/Library/Fonts/Supplemental/Arial Bold.ttf", "C:/Windows/Fonts/arialbd.ttf"]
+B = next((f for f in FONTS if os.path.exists(f)), None) or sys.exit("no bold font found: add one to FONTS in mockups.py")
 f_big, f_sm = ImageFont.truetype(B, 74), ImageFont.truetype(B, 30)
 CAM = (1600, 0, 1920, 180)          # Zoom webcam box
 CAM_NOTAG = (1600, 0, 1920, 150)    # same, above the name tag
